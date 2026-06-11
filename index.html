@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panadería Elam</title>
+  <link rel="stylesheet" href="style\style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🥐 Panadería Elam</h1>
+    <p>Calidad que distingue</p>
+  </header>
+
+  <nav>
+    <a href="#menu">Menú</a>
+    <a href="#ordena">Ordena Aquí</a>
+    <a href="#promociones">Promociones</a>
+  </nav>
+
+  <!-- MENÚ -->
+  <section id="menu">
+    <h2>🍞 Nuestro Menú</h2>
+
+    <div class="menu-items">
+
+      <div class="card">
+        <img src="img\img1.jpg">
+        <h3>Pan Artesanal</h3>
+        <p>Delicioso pan recién horneado.</p>
+        <p><strong>$35 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img2.jpg">
+        <h3>Croissant</h3>
+        <p>Crujiente y mantequilloso.</p>
+        <p><strong>$28 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img3.jpg">
+        <h3>Pan Colombiano</h3>
+        <p>Pan de trigo.</p>
+        <p><strong>$25 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img4.jpg">
+        <h3>Pastel de Chocolate</h3>
+        <p>Perfecto para cualquier ocasión.</p>
+        <p><strong>$250 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img5.jpg">
+        <h3>Pan casero</h3>
+        <p>Perfecto para sandwich.</p>
+        <p><strong>$70 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img6.jpg">
+        <h3>Pan de muerto</h3>
+        <p>Con un dulce toque anaranjado.</p>
+        <p><strong>$200 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img7.jpg">
+        <h3>Pan rústico</h3>
+        <p>Destaca por su corteza crujiente.</p>
+        <p><strong>$65 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img8.jpg">
+        <h3>Conchamacos</h3>
+        <p>La nueva variante de las conchas.</p>
+        <p><strong>$25 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img9.jpg">
+        <h3>Pan pita</h3>
+        <p>Pan Árabe.</p>
+        <p><strong>$25 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img10.jpg">
+        <h3>Pan de leche</h3>
+        <p>Delicioso pan suave.</p>
+        <p><strong>$30 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img11.jpg">
+        <h3>Pan   Brioche</h3>
+        <p>Recetas italianas</p>
+        <p><strong>$150 MXN</strong></p>
+      </div>
+
+      <div class="card">
+        <img src="img\img12.jpg">
+        <h3>Palitos parmesanos</h3>
+        <p>Perfecto para acompañar tus comidas.</p>
+        <p><strong>$15 MXN</strong></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ORDENA AQUÍ -->
+  <section id="ordena">
+    <h2>🛒 Ordena Aquí</h2>
+
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+
+      <input type="tel" placeholder="Número de teléfono" required>
+
+      <textarea rows="5" placeholder="Escribe tu pedido aquí..." required></textarea>
+
+      <button class="btn" type="submit">Enviar Pedido</button>
+    </form>
+  </section>
+
+  <!--UBICACIÓN-->
+  <section id="encuentra">
+   <h2>Encuentra Nuestra Ubicación</h2>
+   <li>
+    <strong>Dirección Villahermosa Tab:</strong>  Calle Lic. Carlos Alberto Madrazo Becerra #244 Parrilla, 86284 Villahermosa, Tab.
+   </li>
+   <li>
+   <strong> Dirección CDMX:</strong>Colima 179, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX, México
+  </li>
+  <li>
+    <strong>Dirección Colombia:</strong> Cl. 66 Bis #4-34, Chapinero, Bogotá, Cundinamarca, Colombia.
+  </li>
+  <br>
+
+    <p>Escribe una dirección o lugar para buscarlo en el mapa.</p>
+
+    <div class="busqueda">
+        <input type="text" id="direccion" placeholder="Ejemplo: Ciudad de México">
+        <button onclick="buscarUbicacion()">Buscar</button>
+    </div>
+
+    <div class="mapa">
+        <iframe
+            id="mapaFrame"
+            src="https://maps.google.com/maps?q=Ciudad%20de%20Mexico&t=&z=13&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+    </div>
+</section>
+
+<script>
+function buscarUbicacion() {
+    let direccion = document.getElementById("direccion").value;
+
+    if (direccion.trim() !== "") {
+        let mapa = document.getElementById("mapaFrame");
+        mapa.src =
+            "https://maps.google.com/maps?q=" +
+            encodeURIComponent(direccion) +
+            "&t=&z=13&ie=UTF8&iwloc=&output=embed";
+    }
+}
+</script>
+
+
+  <!-- PROMOCIONES -->
+  <section id="promociones">
+    <h2>🎉 Promociones</h2>
+
+    <div class="card">
+      <h3>2x1 en Croissants</h3>
+      <p>Todos los martes de 8:00 AM a 12:00 PM.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+      <h3>Combo Familiar</h3>
+      <p>Llévate 5 piezas de pan y una bebida por solo <strong>$120 MXN</strong>.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+      <h3>Combo Party</h3>
+      <p>Llévate 10 piezas de pan y una bebida por solo <strong>$200 MXN</strong>.</p>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>© 2026 Panadería Elam | Hecho con ❤️</p>
+    <p>síguenos en nuestras redes sociales!!</p>
+    <div class="redes-sociales">
+        <a href="https://www.facebook.com/panaderiaelam/?locale=es_LA" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/panaderiaelam/" target="_blank">Instagram</a>
+        
+    </div>
+  </footer>
+
+</body>
+</html>
